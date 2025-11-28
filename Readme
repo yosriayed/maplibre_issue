@@ -1,0 +1,7 @@
+
+
+## build maplibre
+
+```bash
+QT_ROOT_DIR="/C/Qt/6.10.0/msvc2019_64" ./build_maplibre.sh 
+``` 

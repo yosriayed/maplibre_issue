@@ -1,0 +1,19 @@
+# Build directories
+build/
+build-*/
+
+# MapLibre external dependencies
+external/maplibre-native-qt/build*/
+external/maplibre-native-qt/install/
+external/maplibre-install/
+external/maplibre-build/
+
+
+# Qt generated files
+*.user
+*.autosave
+
+# IDE files
+.vscode/
+.idea/
+*.pro.user*

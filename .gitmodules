@@ -1,0 +1,7 @@
+[submodule "external/maplibre-native-qt"]
+	path = external/maplibre-native-qt
+	url = https://github.com/maplibre/maplibre-native-qt.git
+	
+[submodule "external/vcvars-bash"]
+	path = external/vcvars-bash
+	url = https://github.com/nathan818fr/vcvars-bash.git
