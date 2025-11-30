@@ -8,7 +8,6 @@ external/maplibre-native-qt/install/
 external/maplibre-install/
 external/maplibre-build/
 
-
 # Qt generated files
 *.user
 *.autosave

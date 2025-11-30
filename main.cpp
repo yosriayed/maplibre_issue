@@ -9,30 +9,8 @@
 
 #include <QMapLibre/Utils>
 
-void setupMaplibreRuntime()
-{
-#ifndef MAPLIBRE_INSTALL_DIR
-#error "MAPLIBRE_INSTALL_DIR is not defined"
-#endif
-
-    // Append MapLibre paths to existing environment variables
-    auto appendPath = [](const char *envVar, const QString &newPath)
-    {
-        auto existingPath = qgetenv(envVar);
-        auto updatedPath = existingPath.isEmpty()
-                               ? newPath.toLatin1()
-                               : existingPath + ":" + newPath.toLatin1();
-        qputenv(envVar, updatedPath);
-    };
-
-    appendPath("QML_IMPORT_PATH", QString("%1/qml").arg(MAPLIBRE_INSTALL_DIR));
-    appendPath("QT_PLUGIN_PATH", QString("%1/plugins").arg(MAPLIBRE_INSTALL_DIR));
-}
-
 int main(int argc, char *argv[])
 {
-
-    setupMaplibreRuntime();
 
     QGuiApplication app(argc, argv);
 
